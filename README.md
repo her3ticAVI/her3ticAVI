@@ -54,6 +54,9 @@ Not a fan - I do not have social media, reach me via telekinesis.
 
 These were mainly created to help support a research paper in the efficacy of cyber deception which can be found published on IEEE [here](https://ieeexplore.ieee.org/document/10778664/authors?fbclid=IwY2xjawIzC6tleHRuA2FlbQIxMQABHQQ1TOdcDVbjJruqkJz6XwSylD0mMkKKpcvoQ-FVdmdUfZptN3nwgyXL0Q_aem_NZU1KpTmryQ8k9L5Ud3-uA)
 
+New: Artrap catches AI attack agents like ARTEX and wastes their time. It is built on GoSpoof.
+
+[![Link - github](https://img.shields.io/badge/Tool-ARTRAP-yellow?style=for-the-badge&logo=github)](https://github.com/her3ticAVI/artrap)
 [![Link - github](https://img.shields.io/badge/Tool-GOSPOOF-yellow?style=for-the-badge&logo=github)](https://github.com/blackhillsinfosec/go-spoof)
 [![Link - github](https://img.shields.io/badge/Tool-Conpot-yellow?style=for-the-badge&logo=github)](https://github.com/her3ticAVI/conpot)
 
